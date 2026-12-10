@@ -9,5 +9,7 @@ export default defineConfig({
 		assets: {
 			notFoundHandling: "single-page-application",
 		},
+		// www.yukinkoko.com is redirected to the root domain by a zone redirect rule
+		domains: ["yukinkoko.com", "www.yukinkoko.com"],
 	},
 });
