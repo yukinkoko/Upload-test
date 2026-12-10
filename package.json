@@ -1,0 +1,13 @@
+{
+  "name": "wan-dance",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "cf deploy dog-3d",
+    "deploy:check": "cf deploy dog-3d --dry-run",
+    "dev": "cf dev"
+  },
+  "devDependencies": {
+    "cf": "^1.0.0"
+  }
+}
